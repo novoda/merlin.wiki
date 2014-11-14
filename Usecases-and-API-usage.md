@@ -31,6 +31,8 @@
 
 ##Simple usage
 
+### Get callbacks on connectivity changes
+
 Create Merlin (using `Merlin.Builder()`)
 
 ```java
@@ -63,6 +65,8 @@ merlin.registerConnectable(new Connectable() {
         }
 });
 ```
+
+### Retrieve current network state
 
 Create MerlinsBeard
 
