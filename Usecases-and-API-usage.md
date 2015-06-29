@@ -83,5 +83,15 @@ Use MerlinsBeard to retrieve the current network state
         // Disconnected, do something!
     }
 ```
+
+Use MerlinsBeard to retrieve whether there is a wifi connection
+
+```java
+    if (merlinsBeard.isConnectedToWifi()) {
+        // Connected, do something!
+    } else {
+        // Disconnected, do something!
+    }
+```
     
 The [`MerlinActivity`](https://github.com/novoda/merlin/blob/master/demo/src/main/java/com/novoda/merlin/demo/presentation/base/MerlinActivity.java) within the demo shows a simple way to declutter Merlin from your main application code.
