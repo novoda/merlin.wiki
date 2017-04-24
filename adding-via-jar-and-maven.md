@@ -20,7 +20,7 @@ or if you're using Maven
 ```
 
 
-##Setup##
+## Setup
 
 You'll need to add a few things to your manifest :
 
