@@ -4,7 +4,7 @@ Follow these steps to release a new version of this library:
 ### Increase the version
 Make sure the version number specified in the `merlin/build.gradle` file is correct.
 
-
+[[merlin_images/1.gradle_version.png]]
 
 This form, `0.9.1` is known as **Semantic Versioning** and is structured as `major.minor.patch`. To find out more about Semantic Versioning go to http://semver.org/
 
