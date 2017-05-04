@@ -1,4 +1,3 @@
-## Releasing new versions:
 Follow these steps to release a new version of this library:
 
 ### Increase the version
