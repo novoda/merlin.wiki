@@ -21,8 +21,12 @@ new version is present.
 
 [[merlin_images/4.create_tag.png]]
 
-**Tag version:** Follows the version added in the `merlin/build.gradle` file prefixed with a `v`, `v0.9.1`.
+**Tag version:** Follows the version added in the `merlin/build.gradle` file prefixed with a `v` 
 
-**Release Title:** Will match the Tag version and can include a summary, `v0.9.1:Level 24 support`.
+`v0.9.1`
+
+**Release Title:** Will match the Tag version and can include a summary 
+
+`v0.9.1:Level 24 support`
 
 **Description:** Explain what this release aims to address, include links to any prominent PRs as these will provide more detail.
