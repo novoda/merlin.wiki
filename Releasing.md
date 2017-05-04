@@ -1,26 +1,27 @@
 ## Releasing new versions:
 Follow these steps to release a new version of this library:
 
-#### Increase the version
+### Increase the version
 Make sure the version number specified in the `merlin/build.gradle` file is correct.
 
 
 
 This form, `0.9.1` is known as **Semantic Versioning** and is structured as `major.minor.patch`. To find out more about Semantic Versioning go to http://semver.org/
 
-#### Novoda CI
+### Novoda CI
 Now that a release tag has been created on GitHub we need to head to the Novoda CI. The release job needs
 to be run manually with the `DRY_RUN` parameter unchecked.
 
 ![](https://cloud.githubusercontent.com/assets/1626673/7146040/e0dbb510-e2f0-11e4-9464-43f0e151e92e.png)
 
-#### Head to Bintray
+### Head to Bintray
 After the build has completed on the Novoda CI we head to [bintray](https://bintray.com/novoda/) to make sure that the
 new version is present.
 
-#### Draft a Release
-[Images showing navigation]
+### Draft a Release
 
 **Tag version:** Follows the version added in the `merlin/build.gradle` file prefixed with a `v`, `v0.9.1`.
+
 **Release Title:** Will match the Tag version and can include a summary, `v0.9.1:Level 24 support`.
+
 **Description:** Explain what this release aims to address, include links to any prominent PRs as these will provide more detail.
