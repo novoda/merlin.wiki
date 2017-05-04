@@ -19,7 +19,7 @@ new version is present.
 
 ### Draft a Release
 
-[[merlin_images/4.create_tag.png]]
+[[merlin_images/4.create_tag_additional.png]]
 
 **Tag version:** Follows the version added in the `merlin/build.gradle` file prefixed with a `v` 
 
