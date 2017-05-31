@@ -106,7 +106,7 @@ now need to pass an `Endpoint` to the `MerlinBuilder.withEndpoint()` call.
 where all instances of `Merlin` log to.
 
 
-#### Migrating RxJava Merlin
+## Migrating RxJava Merlin
 
 Clients are no longer forced to support `RxJava` when importing the standard `Merlin` dependency. 
 Clients can now add these optional dependencies to the `build.gradle` file 
