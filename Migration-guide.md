@@ -95,22 +95,22 @@ merlin = new Merlin.Builder()
 
 #### Notable changes for migration
 
-* All builder methods have been rewritten to follow the format `with[ComponentToBuildWith]`.
-  * `setEndPoint` -> `withEndpoint`
-  * `setResponseCodeValidator` -> `withResponseCodeValidator`
+* All builder methods now follow the format `with[ComponentToBuildWith]`.
+  * `setEndPoint()` -> `withEndpoint()`
+  * `setResponseCodeValidator()` -> `withResponseCodeValidator()`
 
 - `Endpoint` to enforce type safety on the `HostPinger`. Clients
-now need to pass an `Endpoint` to the `withEndpoint` builder call.
+now need to pass an `Endpoint` to the `MerlinBuilder.withEndpoint()` call.
 
 - Introduction of a `Logger` to which clients can specify a `LogHandle` dictating
-where all instances of `Merlin` will Log to.
+where all instances of `Merlin` log to.
 
 
 #### Migrating RxJava Merlin
 
-Modules for `RxJava1` and `RxJava2`, clients are no longer forced to include these
-dependencies as part of their build process. Clients can now add these optional
-dependencies to the `build.gradle` file in addition to the standard `Merlin` dependency.
+Clients are no longer forced to support `RxJava` when importing the standard `Merlin` dependency. 
+Clients can now add these optional dependencies to the `build.gradle` file 
+in addition to the standard `Merlin` dependency.
 
 ```gradle
 compile 'com.novoda:merlin-rxjava:[version_number]'
