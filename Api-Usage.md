@@ -1,5 +1,3 @@
-## Simple usage
-
 ### Get callbacks on connectivity changes
 
 Create Merlin (using `Merlin.Builder()`)
