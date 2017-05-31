@@ -1,4 +1,4 @@
-## Pre v1 Melin
+#### Pre v1 Melin
 Below is a sample usage of Merlin pre v1 release.
 
 ```java
@@ -35,7 +35,7 @@ merlin = new Merlin.Builder()
         });
 ```
 
-## Migrating the above example
+#### Migrating the above example
 Below is the migration of the above code to post v1 Merlin.
 
 ```java
@@ -93,7 +93,7 @@ merlin = new Merlin.Builder()
 
 
 
-## Notable changes for migration
+#### Notable changes for migration
 
 * All builder methods have been rewritten to follow the format `with[ComponentToBuildWith]`.
   * `setEndPoint` -> `withEndpoint`
@@ -106,7 +106,7 @@ now need to pass an `Endpoint` to the `withEndpoint` builder call.
 where all instances of `Merlin` will Log to.
 
 
-## Migrating RxJava Merlin
+#### Migrating RxJava Merlin
 
 Modules for `RxJava1` and `RxJava2`, clients are no longer forced to include these
 dependencies as part of their build process. Clients can now add these optional
