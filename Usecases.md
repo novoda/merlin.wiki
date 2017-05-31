@@ -4,7 +4,7 @@ onConnect | Description
 
 onDisconnect | Description
 --- | ---
-<img src="https://raw.github.com/novoda/merlin/master/releases/res/on_disconnect.jpg" width="700"/> | **When** the network state changes from connected to disconnected. <p>**Because** you probably want to tell the user they're now offline! or disable certain functionality until a reliable connection is available again.
+<img src="https://raw.github.com/novoda/merlin/master/releases/res/on_disconnect.jpg" width="700"/> | **When** the network state changes from connected to disconnected and a host ping was unsuccessful. <p>**Because** you probably want to tell the user they're now offline! or disable certain functionality until a reliable connection is available again.
 
 onBind(NetworkStatus networkStatus) | **When** you want to know the current network status, without performing a host ping. **Because** you need to know if a network connection is available quickly.
 --- | ---
