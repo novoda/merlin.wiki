@@ -102,8 +102,7 @@ merlin = new Merlin.Builder()
 - `Endpoint` to enforce type safety on the `HostPinger`. Clients
 now need to pass an `Endpoint` to the `MerlinBuilder.withEndpoint()` call.
 
-- Introduction of a `Logger` to which clients can specify a `LogHandle` dictating
-where all instances of `Merlin` log to.
+- `MerlinBuilder.withLogging()` has been deprecated and replaced with a `Logger`. Clients can now specify a `LogHandle` dictating where all instances of `Merlin` log to.
 
 
 ## Migrating RxJava Merlin
