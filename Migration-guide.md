@@ -35,6 +35,8 @@ merlin = new Merlin.Builder()
         });
 ```
 
+<br/>
+
 #### Migrating the above example
 Below is the migration of the above code to v1 Merlin.
 
@@ -91,7 +93,7 @@ merlin = new Merlin.Builder()
     }
 ```
 
-
+<br/>
 
 #### Notable changes for migration
 
@@ -104,6 +106,7 @@ now need to pass an `Endpoint` to the `MerlinBuilder.withEndpoint()` call.
 
 - `MerlinBuilder.withLogging()` has been deprecated and replaced with a `Logger`. Clients can now specify a `LogHandle` dictating where all instances of `Merlin` log to.
 
+<br/>
 
 ## Migrating RxJava Merlin
 
