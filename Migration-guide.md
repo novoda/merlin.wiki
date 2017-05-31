@@ -36,7 +36,7 @@ merlin = new Merlin.Builder()
 ```
 
 #### Migrating the above example
-Below is the migration of the above code to post v1 Merlin.
+Below is the migration of the above code to v1 Merlin.
 
 ```java
 merlin = new Merlin.Builder()
