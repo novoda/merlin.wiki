@@ -1,33 +1,17 @@
+onConnect | Description
+--- | ---
+<img src="https://raw.github.com/novoda/merlin/master/releases/res/on_connect.jpg" width="700"/> | **When** the network state changes from disconnected to connected and a successful host ping has completed. <p>**Because** you have just acquired a valid network connection, time to update stale data! />
 
-## Usecases
+onDisconnect | Description
+--- | ---
+<img src="https://raw.github.com/novoda/merlin/master/releases/res/on_disconnect.jpg" width="700"/> | **When** the network state changes from connected to disconnected. <p>**Because** you probably want to tell the user they're now offline! or disable certain functionality until a reliable connection is available again. />
 
-#### `onConnect()`
+onBind(NetworkStatus networkStatus) | **When** you want to know the current network status, without performing a host ping. **Because** you need to know if a network connection is available quickly.
+--- | ---
 
-![](https://raw.github.com/novoda/merlin/master/releases/res/on_connect.jpg)
+isConnected() | **When** you want to know the current network status, without performing a host ping. **Because** you need to know if a network connection is available quickly.
+--- | ---
 
-**When** the network state changes from disconnected to connected and a successful host ping has completed.
-
-**Because** you have just acquired a valid network connection, time to update stale data!
-
-#### `onDisconnect()`
-
-![](https://raw.github.com/novoda/merlin/master/releases/res/on_disconnect.jpg)
-
-**When** the network state changes from connected to disconnected.
-
-**Because** you probably want to tell the user they're now offline! or disable certain functionality until a reliable connection is available again.
-
-#### `onBind(NetworkStatus networkStatus)`
-
-**When** the `MerlinService` has binded, the current `NetworkStatus` is provided, although this is without pinging a host. 
-
-**Because** you may need to know the current state of the network before a network change occurs.
-
-#### `isConnected()`
-
-**When** you want to know the current network status, without performing a host ping.
-
-**Because** you need to know if a network connection is available quickly.
 
 ## Simple usage
 
