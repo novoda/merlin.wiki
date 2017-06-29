@@ -4,6 +4,4 @@ To get up and running quickly check out the `Merlin` [https://github.com/novoda/
 
 <br/>
 
-Landing Screen | Simple Demo
---- | ---
-[[merlin_images/app_landing.png]] | [[merlin_images/usecase_on_connect.png]]
+[[merlin_images/merlin_home.gif]]
