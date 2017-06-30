@@ -3,5 +3,5 @@ To get up and running quickly check out the `Merlin` [https://github.com/novoda/
 <br/>
 
 <p align=center>
-<img src="https://raw.githubusercontent.com/wiki/novoda/merlin/merlin_images/merlin_home.gif" width="400"/>
+<img src="https://raw.githubusercontent.com/wiki/novoda/merlin/merlin_images/home.gif" width="400"/>
 </p>
