@@ -17,7 +17,7 @@ to be run manually with the `DRY_RUN` parameter unchecked.
 After the build has completed on the Novoda CI we head to [bintray](https://bintray.com/novoda/) to make sure that the
 new version is present.
 
-### Draft a Release
+### Publish a Release
 
 [[merlin_images/4.create_tag_additional.png]]
 
